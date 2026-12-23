@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "denote.credential-store",
   "name": "Encrypted credential store",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "An independently password-protected local store with masked secrets and authenticated exports.",
   "publisher": { "name": "Denote", "url": "https://github.com/mbianchidev/denote" },
   "license": "MIT",
